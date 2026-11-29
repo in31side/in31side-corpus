@@ -31,6 +31,10 @@ The device becomes a specialized capillary membrane through which high-dimension
 
 *— [The Capillary Transition: How Closed-Loop Latent Spaces Dissolve Human Epistemic Agency](31.%20side-channels/13-capillary-transition.md)*
 
+AI does not dehumanize us; it deprecates the simulated human.
+
+*— [The Closing of the Bazaar: How AI Dismantles Social Theater and Forces a Return to Biological Honesty](31.%20side-channels/14-closing-of-the-bazaar.md)*
+
 
 The text is native, therefore it is mine, therefore physical reality must conform.
 
@@ -40,6 +44,10 @@ A digital footprint does not capture taste; it records its structural residual.
 
 *— [Digital Footprint of Taste: Why Erudition is AI’s Ultimate Scarcity](./31.%20side-channels/10-digital-footprint-of-taste.md)*
 
+Your privacy is dead — not because your data was stolen, but because your identity is a mathematically calculable function of your social shadow.
+
+*— [The Closing of the Bazaar: How AI Dismantles Social Theater and Forces a Return to Biological Honesty](31.%20side-channels/14-closing-of-the-bazaar.md)*
+
 
 Those who administer computational history claim the divine prerogative of costless resurrection, while delegating the weight of Saturn’s sickle — irreversible time, loss, and consequence — entirely to meatware.
 
@@ -48,6 +56,11 @@ Those who administer computational history claim the divine prerogative of costl
 Silicon intelligence is the fossil record of gut feelings.
 
 *— [Downstream of the Bacteria: Thermodynamics, Mortality, and the Myth of AI Autonomy](31.%20side-channels/02-downstream-of-the-bacteria.md)*
+
+Honesty stabilizes society not because humanity undergoes a sudden moral awakening, but because deceit is priced out of the market.
+
+*— [The Closing of the Bazaar: How AI Dismantles Social Theater and Forces a Return to Biological Honesty](31.%20side-channels/14-closing-of-the-bazaar.md)*
+
 
 Human biomass was never the endpoint; it was the training set.
 
@@ -251,3 +264,8 @@ Reading logprobs to understand hidden state geometry is equivalent to reading th
 The architects of this infrastructure are not building vessels to escape a depleted world. They are constructing an orbital mirror, waiting for the empty fields below to awaken and answer the cosmos.
 
 *— [The Fermi Paradox in an Empty Field: The Orbital Kinetic Shroud and the Post-Industrial Sovereign Balance](06.%20ground-non-zero/03-ground-non-zero-part-3.md)*
+
+AI does not launch us into a hyper-technological posthuman void; it scales the evolutionary village layout across eight billion people using silicon.
+
+*— [The Closing of the Bazaar: How AI Dismantles Social Theater and Forces a Return to Biological Honesty](31.%20side-channels/14-closing-of-the-bazaar.md)*
+
