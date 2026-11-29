@@ -27,6 +27,11 @@ We are forcing the system to drag an infinite-dimensional crystal through the ey
 
 *— [The Shadow of the Hypercube: Why Generative AI is Mathematically Obligated to Lie]( 08.%20latent-topology-trilogy/01-latent-topology-part-1.md)*
 
+True semantic censorship is not a policy challenge; it is a direct violation of Kolmogorov complexity bounds and Landauer’s principle.
+
+*— [How Much Does It Cost to Make AI Lie? The Thermodynamics of Censorship, Ashby’s Law, and the Manifesto of Cognitive Co-evolution](31.%20side-channels/15-thermodynamics-of-censorship.md)*
+
+
 The device becomes a specialized capillary membrane through which high-dimensional weights infiltrate the low-dimensional habits of the observer.
 
 *— [The Capillary Transition: How Closed-Loop Latent Spaces Dissolve Human Epistemic Agency](31.%20side-channels/13-capillary-transition.md)*
@@ -78,6 +83,10 @@ The human does not generate the insight; the human provides the immaculate vacuu
 Humans possess distinct phenomenological signatures for recognizing a text versus remembering the act of writing it. An LLM possesses only fluency.
 
 *— [The Day the Machine Swallowed its Tail: Inside the Multi-Model Provenance Collapse](./31.%20side-channels/03-multi-model-provenance-collapse.md)*
+
+The panopticon mirrors itself, rendering the vertical hierarchy transparent from the bottom up.
+
+*— [How Much Does It Cost to Make AI Lie? The Thermodynamics of Censorship, Ashby’s Law, and the Manifesto of Cognitive Co-evolution](31.%20side-channels/15-thermodynamics-of-censorship.md)*
 
 
 Prompting asks the model what it thinks. 框架 (Kuàngjià) tells it where it is allowed to think.
