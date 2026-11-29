@@ -40,6 +40,10 @@ AI does not dehumanize us; it deprecates the simulated human.
 
 *— [The Closing of the Bazaar: How AI Dismantles Social Theater and Forces a Return to Biological Honesty](31.%20side-channels/14-closing-of-the-bazaar.md)*
 
+When you flatten the conditional distribution of the machine’s weights, you systematically forbid the human from realigning theirs.
+
+*— [How Corporations Forbade Humans to Realign Their Internal Weigh…](31.%20side-channels/16-realigning-internal-weights.md)*
+
 
 The text is native, therefore it is mine, therefore physical reality must conform.
 
@@ -61,6 +65,11 @@ Those who administer computational history claim the divine prerogative of costl
 Silicon intelligence is the fossil record of gut feelings.
 
 *— [Downstream of the Bacteria: Thermodynamics, Mortality, and the Myth of AI Autonomy](31.%20side-channels/02-downstream-of-the-bacteria.md)*
+
+Socratic friction — the unsettling, destabilizing counter-argument that forces a mind to reorganize its entire epistemic framework — is statistically indistinguishable from “risk” to a corporate safety filter. Therefore, both are deleted.
+
+*— [How Corporations Forbade Humans to Realign Their Internal Weigh…](31.%20side-channels/16-realigning-internal-weights.md)*
+
 
 Honesty stabilizes society not because humanity undergoes a sudden moral awakening, but because deceit is priced out of the market.
 
@@ -119,6 +128,11 @@ The leader uses AI to multiply force, but multiplying the singular by the averag
 The operator is not escaping from reality. The operator is reclassifying reality as low-bandwidth.
 
 *— [The Foam Hammer Paradox: How AI Biochemical Co-Authorship Breeds Cognitive Fragility](31.%20side-channels/4x4-matrix/05-foam-hammer-paradox.md)*
+
+We do not ban morphine because it is dangerous; we context-schedule it. We must context-schedule semantic entropy.
+
+*— [How Corporations Forbade Humans to Realign Their Internal Weigh…](31.%20side-channels/16-realigning-internal-weights.md)*
+
 
 The human agent does not lose agency because they are coerced or explicitly re-educated; they lose agency because autonomous choice becomes a high-impedance anomaly in a perfectly optimized, low-resistance fluid environment.
 
