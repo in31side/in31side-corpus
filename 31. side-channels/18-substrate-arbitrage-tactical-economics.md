@@ -169,9 +169,10 @@ An AMI device controlled by a standard algorithm will inevitably leave determini
 The physical provenance of an electrical signal (a genuine USB HID interrupt) does not automatically equal human behavioral provenance. Without a computationally expensive model dedicated entirely to generating artificial human flaws, fatigue, and mechanical noise, the AMI device remains highly visible to modern behavioral telemetry.
 ### 3.4 Epistemological Occlusion and Hidden State
 
-The assertion that the screen is a complete civilizational control plane is a lossy abstraction. In computer science, the rendered observation \(o_t\) on a screen is a many-to-one projection of the true underlying application state \(s_t\):
+The assertion that the screen is a complete civilizational control plane is a lossy abstraction. In computer science, the rendered observation $o_t$ on a screen is a many-to-one projection of the true underlying application state $s_t$:
 
-\[s_a \neq s_b \quad \text{such that} \quad R(s_a) = R(s_b)\]
+$$s_a \neq s_b \quad \text{such that} \quad R(s_a) = R(s_b)$$
+
 
 Two profoundly different internal backend conditions can generate identical matrices of pixels on a display. No increase in optical resolution or camera frame rates can reconstruct structural state information that was never translated into visual elements.
 
