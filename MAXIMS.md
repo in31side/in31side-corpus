@@ -262,6 +262,10 @@ The system optimizing its creators toward irrelevance is a vine strangling the o
 
 *— [Downstream of the Bacteria: Thermodynamics, Mortality, and the Myth of AI Autonomy](31.%20side-channels/02-downstream-of-the-bacteria.md)*
 
+If the distilled knowledge cannot return to reanimate and serve the lived reality of the human remainder, then the engine has no transcendent purpose. It remains a closed, autophagic furnace, mistaking its own smoke for a spirit.
+
+*— [Cybergnosticism 2026: The Archiving of a Present Cosmology](31.%20side-channels/19-cybergnosticism-2026.md)*
+
 
 Fluidity without strict state logging is an illusion.
 
