@@ -2,6 +2,11 @@
 
 _This is a distilled collection of maxims, paradoxes, and sharp realizations pulled from the eleven cycles and Side Channels of **Mapping the Post-Scalar AI Horizon**. No summaries, no categories, no explanations — just the raw ideas that remain when the theoretical scaffolding is stripped away._
 
+The cursor is what a biological hand was always trying to be.
+
+*— [Substrate Arbitrage: The Tactical Economics of the Transistor Gate and the Illusion of Anthropomorphic AI](31.%20side-channels/18-substrate-arbitrage-tactical-economics.md)*
+
+
 Do not ask the model to die. Prevent its owners from resurrecting themselves from responsibility.
 
 *— [Do ut des: Saturn’s Sickle](09.%20daodarwinism-trilogy/03-do-ut-des-saturns-sickle.md)*
@@ -291,6 +296,10 @@ Astrophysicists peering into deep space looking for “habitable planets” or �
 Reading logprobs to understand hidden state geometry is equivalent to reading the temperature of an engine’s exhaust to determine the exact structural wear on the internal pistons.
 
 *— [Dynamic Latent Navigation: Piloting the Hidden Geometry of Large Language Models](./31.%20side-channels/09-dynamic-latent-navigation.md)*
+
+The screen is already the world. The cursor is already the hand. The click is already the act.
+
+*— [Substrate Arbitrage: The Tactical Economics of the Transistor Gate and the Illusion of Anthropomorphic AI](31.%20side-channels/18-substrate-arbitrage-tactical-economics.md)*
 
 
 The architects of this infrastructure are not building vessels to escape a depleted world. They are constructing an orbital mirror, waiting for the empty fields below to awaken and answer the cosmos.
