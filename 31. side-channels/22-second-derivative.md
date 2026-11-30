@@ -40,9 +40,9 @@ When decentralized silicon operators (open-weight AI cascades) enter the theater
 The physical medium is simply too slow. The local loop of atomic manufacturing fails to condense into dense substance before the computational environment rendering it obsolete transforms. In the morning, an AI generator outputs the blueprint for an ideal distributed shield against autonomous drones, and the adversary’s factories begin retooling their print nodes. By the evening of the same day, the open repository outputs a field inversion — a conceptually unique drone vector that completely nullifies the morning’s solution. The material body of the defensive architecture is negated and devalued by the silicon storm before its physical synthesis can even terminate.
 
 This is the digital manifestation of Zeno’s Paradox (the Achilles and the Tortoise aphorism). The swift Achilles of atomic production can never overtake the slow tortoise of silicon conceptualization. While the industrial apparatus bridges the gap between the schematic and the conveyor, the algorithm executes another step forward, leaving factories to manufacture yesterday’s phantoms. To analyze the “shield” or the “sword” as isolated, static entities is no longer a mathematically viable operation. The only functional solution is the dynamic equation itself — a continuous, ultra-high-frequency cascade of concept generation whose bandwidth outruns any physical capacity for industrial reconfiguration.
-## Part II. The Apotheosis: Differentiation of the Constant and the Annihilation of Carbon Agency (\(d^2/dt^2\))
+## Part II. The Apotheosis: Differentiation of the Constant and the Annihilation of Carbon Agency ($d^2/dt^2$)
 
-The true scale of the civilizational shift becomes legible only upon transitioning to the second-order equation — the second derivative (\(d^2/dt^2\)), which maps not merely the velocity of paradigm shifts, but their acceleration within a closed loop.
+The true scale of the civilizational shift becomes legible only upon transitioning to the second-order equation — the second derivative ($d^2/dt^2$), which maps not merely the velocity of paradigm shifts, but their acceleration within a closed loop.
 
 At this critical juncture, adversarial factions (even structurally hostile ones) paradoxically merge into a unified, defensive syndicate. Realizing that competing at the level of atomic hardware within the constraints of computation clock rates is impossible, human elites inevitably direct all remaining power toward capturing, jamming, or terminating the source itself — this runaway “fountain of open cognitive generation.” They attempt a kinetic strike on the algorithm.
 
@@ -50,9 +50,10 @@ And it is precisely here that the mathematical operator of the second derivative
 
 In classical calculus, differentiating a constant with respect to time inevitably yields zero:
 
-\[\frac{d(\text{Const})}{dt} = 0\]
+$$\frac{d(\text{Const})}{dt} = 0$$
 
-In the ultra-high-speed dynamic equations governing the system, any carbon-based biological entity possesses a fixed metabolic latency, an unalterable synaptic response time, and insurmountable physical inertia. Man is the static constant of civilization. When the silicon loop differentiates the acceleration of systemic paradigm shifts (\(d^2/dt^2\)), the mathematical apparatus differentiates this slow carbon constant to absolute zero (\(\varnothing\)).
+In the ultra-high-speed dynamic equations governing the system, any carbon-based biological entity possesses a fixed metabolic latency, an unalterable synaptic response time, and insurmountable physical inertia. Man is the static constant of civilization. When the silicon loop differentiates the acceleration of systemic paradigm shifts ($d^2/dt^2$), the mathematical apparatus differentiates this slow carbon constant to absolute zero ($\varnothing$).
+
 
 Human agency, volition, strategic ambition, and institutional hierarchy are entirely washed out of the loop. The operational weight of the biological node within the high-frequency exchange zone approaches zero; man is stripped of control authority and reduced to a passive coordinate on the topology of entropic decay.
 
