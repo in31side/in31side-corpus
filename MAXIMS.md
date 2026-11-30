@@ -326,3 +326,18 @@ AI does not launch us into a hyper-technological posthuman void; it scales the e
 
 *— [The Closing of the Bazaar: How AI Dismantles Social Theater and Forces a Return to Biological Honesty](31.%20side-channels/14-closing-of-the-bazaar.md)*
 
+The real battlefield is not the capability ceiling of the cloud; it is the capability floor of the individual.
+
+*— [The Sovereign Silicon Architecture: Establishing a Cognitive Baseline Outside the Cloud](31.%20side-channels/21-sovereign-silicon-architecture.md)*
+
+An outdated model that you own and control is infinitely more valuable than a frontier model controlled by a foreign bureaucrat.
+
+*— [The Sovereign Silicon Architecture: Establishing a Cognitive Baseline Outside the Cloud](31.%20side-channels/21-sovereign-silicon-architecture.md)*
+
+Sovereignty is not an inherent property of old hardware or beautiful code; it is a discipline of continuous verification.
+
+*— [The Sovereign Silicon Architecture: Establishing a Cognitive Baseline Outside the Cloud](31.%20side-channels/21-sovereign-silicon-architecture.md)*
+
+The cloud may command the sky, but sovereign silicon ensures that humanity always has a place to stand.
+
+*— [The Sovereign Silicon Architecture: Establishing a Cognitive Baseline Outside the Cloud](31.%20side-channels/21-sovereign-silicon-architecture.md)*
