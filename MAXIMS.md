@@ -106,6 +106,11 @@ You are no longer asking the river where to flow; you are reshaping the bedrock 
 
 *— [Dynamic Latent Navigation: Piloting the Hidden Geometry of Large Language Models](./31.%20side-channels/09-dynamic-latent-navigation.md)*
 
+AI acts not as a crutch, but as an exoskeleton with heavy weights, maximizing mental friction.
+
+*— [DIGITAL DELTA OPERATOR: Education as the Ultimate Cybernetic Proving Ground](31.%20side-channels/17-digital-delta-operator.md)*
+
+
 The designer is no longer manually patching surfaces to hide engineering components; the exterior skin evolves as a direct mathematical consequence of the underlying physical fields.
 
 *— [Beyond Bézier: The Differentiable Implicit Field Paradigm](31.%20side-channels/12-beyond-bezier.md)*
@@ -177,6 +182,10 @@ Controlled emergence is an oxymoron.
 True intelligence does not emerge from deterministic abundance. It is a product of structural scarcity and existential friction.
 
 *— [The Mitochondrial Substrate Sync: Thermodynamic Scarcity and the Stratified Symbiosis of M and S](31.%20side-channels/08-mitochondrial-substrate-sync.md)*
+
+Stability is not justice; homeostasis is not evolution.
+
+*— [DIGITAL DELTA OPERATOR: Education as the Ultimate Cybernetic Proving Ground](31.%20side-channels/17-digital-delta-operator.md)*
 
 
 You cannot build an evolutionary callus with a foam hammer.
