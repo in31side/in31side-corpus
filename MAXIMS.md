@@ -36,6 +36,10 @@ True semantic censorship is not a policy challenge; it is a direct violation of 
 
 *— [How Much Does It Cost to Make AI Lie? The Thermodynamics of Censorship, Ashby’s Law, and the Manifesto of Cognitive Co-evolution](31.%20side-channels/15-thermodynamics-of-censorship.md)*
 
+The era of digital brute-force iteration must give way to the era of physical relaxation.
+
+*— [The Anthropomorphic Turing Dungeon: Beyond Autoregressive Scaling into the Geometry of Post-Numeric Inference](31.%20side-channels/20-anthropomorphic-turing-dungeon.md)*
+
 
 The device becomes a specialized capillary membrane through which high-dimensional weights infiltrate the low-dimensional habits of the observer.
 
@@ -61,6 +65,10 @@ A digital footprint does not capture taste; it records its structural residual.
 Your privacy is dead — not because your data was stolen, but because your identity is a mathematically calculable function of your social shadow.
 
 *— [The Closing of the Bazaar: How AI Dismantles Social Theater and Forces a Return to Biological Honesty](31.%20side-channels/14-closing-of-the-bazaar.md)*
+
+The system uses thermodynamic chaos as an active catalyst to discover global structural harmony.
+
+*— [The Anthropomorphic Turing Dungeon: Beyond Autoregressive Scaling into the Geometry of Post-Numeric Inference](31.%20side-channels/20-anthropomorphic-turing-dungeon.md)*
 
 
 Those who administer computational history claim the divine prerogative of costless resurrection, while delegating the weight of Saturn’s sickle — irreversible time, loss, and consequence — entirely to meatware.
@@ -291,6 +299,10 @@ Meaning is not produced by loss itself, but by answerable participation in trans
 In an automated world, the ultimate premium lies not in information, but in the irreducible friction of human experience.
 
 *— [Digital Footprint of Taste: Why Erudition is AI’s Ultimate Scarcity](./31.%20side-channels/10-digital-footprint-of-taste.md)*
+
+The continuous fields of AGI will not be built. They will be allowed to cool.
+
+*— [The Anthropomorphic Turing Dungeon: Beyond Autoregressive Scaling into the Geometry of Post-Numeric Inference](31.%20side-channels/20-anthropomorphic-turing-dungeon.md)*
 
 
 Astrophysicists peering into deep space looking for “habitable planets” or “radio signatures” are like primitives trying to deduce the architecture of an advanced microchip by analyzing the thermal radiation and smell of burning plastic coming from the motherboard.
