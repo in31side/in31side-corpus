@@ -1,6 +1,6 @@
 # In31side Corpus: Mapping the Post-Scalar AI Horizon
 
-[![DOI](https://zenodo.org)](https://doi.org)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24755967.svg)](https://doi.org/10.5281/zenodo.24755967)
 
 
 A conceptual, philosophical, and architectural research corpus exploring cybernetics, machine epistemology, post-scalar economics, unified stack ontologies, and post-scalar artificial intelligence.
